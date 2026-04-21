@@ -83,9 +83,28 @@
         "collapsible_tab_rKVyNY": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Collapsible row",
+            "heading": "What age is this for?",
             "icon": "star",
-            "content": "",
+            "content": "<p>{{ product.title }} is recommended for ages {{ product.metafields.custom.recommended_ages.value }}.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_9RYbQY": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "What topics does it cover?",
+            "icon": "star",
+            "content": "<p>{{ product.title }} covers topics like personal freedom, free market economics, and entrepreneurism.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_nL7Rwq": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "What age is this for?",
+            "icon": "star",
+            "content": "<p>{{ product.title }} is recommended for ages {{ product.metafields.custom.recommended_ages.value }}.</p>",
             "page": ""
           }
         },
@@ -117,6 +136,8 @@
         "description",
         "popup_RzmqbB",
         "collapsible_tab_rKVyNY",
+        "collapsible_tab_9RYbQY",
+        "collapsible_tab_nL7Rwq",
         "icon_with_text_TmywmQ"
       ],
       "settings": {

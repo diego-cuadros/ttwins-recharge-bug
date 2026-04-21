@@ -63,6 +63,14 @@
           {% endif %}
           class="product-variant-id"
         >
+          {% comment %} Added 2026-04-21: Hidden selling_plan input added to support subscription-only products on the Replo PDP template. {% endcomment %}
+          {%- if product.requires_selling_plan and template.suffix == 'replo-pdp' -%}
+            <input
+              type="hidden"
+              name="selling_plan"
+              value="{{ product.selected_or_first_available_variant.selling_plan_allocations.first.selling_plan.id }}"
+            >
+          {%- endif -%}
 
         {%- if gift_card_recipient_feature_active -%}
           {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}

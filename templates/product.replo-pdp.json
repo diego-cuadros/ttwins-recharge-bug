@@ -129,6 +129,9 @@
         "collapsible_tab_fqHf9p",
         "collapsible_tab_3j6LMa"
       ],
+      "custom_css": [
+        "summary {padding-left: 12px; padding-right: 12px;}"
+      ],
       "settings": {
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",

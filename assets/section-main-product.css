@@ -262,7 +262,7 @@ a.product__text {
 }
 
 .product__accordion .accordion__content {
-  padding: 0 1rem;
+  padding: 1rem 4.5rem;
 }
 
 .product .price .badge {
